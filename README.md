@@ -127,6 +127,10 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 
 连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则和最简单动作见 [systems-thinking/references/17-viewpoints.md](systems-thinking/references/17-viewpoints.md)。
 
+<p align="center">
+  <img src="systems-thinking/assets/4-knowledge-graph.gif" alt="知识图谱动画：从一个问题进去，沿连线找相邻观点" width="480"/>
+</p>
+
 ```mermaid
 graph LR
   subgraph G1["看见问题"]
@@ -211,7 +215,7 @@ systems-thinking/
 │   ├── 17-viewpoints.md          # 17 个观点:原文规则 + 最简单动作
 │   ├── knowledge-graph.md        # 知识图谱、26 条关联及来源、问题入口表
 │   └── gotchas.md                # 常见偏差与处理
-├── assets/                       # 文章配图,不在本页展示
+├── assets/                       # 知识图谱动画见上文;其余文章配图不在本页展示
 └── evals/
     ├── cases.md                  # 评估用例;A/B 尚未运行
     └── simulation/               # 同代理模拟记录,不是外部基准
