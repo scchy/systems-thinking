@@ -41,5 +41,8 @@ S17 对 `cases.md` 用例 7:记录里没有足够事实画出回路时,把那一
 | 第一轮 | 0.1.0(改动前) | [round-1.md](round-1.md) |
 | 第二轮 | 0.2.0 | [round-2.md](round-2.md) |
 | 第三轮 | 0.2.1 | [round-3.md](round-3.md) |
+| 第四轮 | 0.3.0,规则收成一般说法之后重写 | [round-4.md](round-4.md) |
+
+第四轮不是重读前三轮。前 20 个场景和后加的 16 个场景都按 0.3.0 重新写了回复。后 16 个没有用来写这些规则,见 [04-held-out-users.md](04-held-out-users.md)。
 
 同一批用户消息三轮都用,见 [01-user-simulator.md](01-user-simulator.md)。汇总表见 [scores.md](scores.md)。改了什么见 [iterations.md](iterations.md)。
