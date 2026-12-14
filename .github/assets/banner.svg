@@ -1,0 +1,35 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16181d"/>
+      <stop offset="0.55" stop-color="#243038"/>
+      <stop offset="1" stop-color="#1b3338"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3e6c4"/>
+      <stop offset="1" stop-color="#9fd7c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#9fd7c8" stroke-opacity="0.4" stroke-width="1.5">
+    <path d="M88 76 L164 138 L112 208"/>
+    <path d="M1036 70 L1112 134 L1052 214"/>
+  </g>
+  <g fill="#f3e6c4">
+    <circle cx="88" cy="76" r="5"/>
+    <circle cx="164" cy="138" r="4"/>
+    <circle cx="112" cy="208" r="5"/>
+    <circle cx="1036" cy="70" r="5"/>
+    <circle cx="1112" cy="134" r="4"/>
+    <circle cx="1052" cy="214" r="5"/>
+  </g>
+  <text x="600" y="118" font-size="60" font-weight="800" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        fill="url(#accent)">systems-thinking</text>
+  <text x="600" y="168" font-size="26" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        fill="#e8f0f2">系统思维的最小行动指南</text>
+  <text x="600" y="214" font-size="17" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        fill="#9db8c4">事件  ·  模式  ·  结构  ·  一个最小行动</text>
+</svg>
