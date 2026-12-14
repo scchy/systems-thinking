@@ -4,7 +4,7 @@
   <h3>生活里反复出现的麻烦,变成今天就能做的一个动作</h3>
 
   [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-  [![Skill](https://img.shields.io/badge/skill-0.1.0-blue.svg)](systems-thinking/SKILL.md)
+  [![Skill](https://img.shields.io/badge/skill-0.3.1-blue.svg)](systems-thinking/SKILL.md)
 
   **中文** · [⚡ 30 秒上手](#-30-秒上手) · [⚖️ 用和不用](#-用和不用) · [✨ 你会得到什么](#-你会得到什么) · [🕸 知识图谱](#-17-个观点的知识图谱)
 </div>
@@ -85,7 +85,7 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 
 **最小行动:** 今天把这三次里你记得的「又胖回来」之前那一刻写下来。有一样的地方就圈出来,没有就空着。
 
-**之后再看:** 列出周围不变的三样。如果你后来写明三次用的是同一层办法,而且已经失败两次,再换到习惯或规则;换哪一条由你定。
+**之后再看:** 周围会保持不变的几样。
 
 **下次记录什么:** 下次再发现胖回来,当天记下回来前一刻在做什么。
 
@@ -108,13 +108,13 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 | 最小行动 | 一个,写清做什么、什么时候做 |
 | 下次记录什么 | 一两条,便于判断是否重复 |
 
-这些情况不走这套流程:一次性的事,而且你只要当下的办法;与个人或工作安排无关的技术问题、写代码、闲聊;你只要文章摘要或翻译。身体、心理、法律或重大财务上要做决定时,只整理你说过的事实,不给诊断或结论,并建议咨询专业人士。上面的例子只处理「三次又回来」这件重复的事。
+这些事不用上面那套分析:只发生一次、你只想马上办的事;写代码或修技术问题;把一段话翻译或缩成摘要;随便聊聊。问病、问药、心里已经撑不住、要人教你打官司或签一份长期合同、把大部分积蓄押进去,只整理你已经说过的话,并建议找专业的人,不替你下结论。减肥又回来、熬夜、每个月钱剩不下这种反复出现的日常,仍然用上面的做法。
 
 有些记录一个人很难长期坚持,例如随手记下不爽的时刻、每月复盘、持续记下开销。可以让 Agent 助手(如 OpenClaw、Hermes、Grok Bot)或在线笔记帮忙整理。这是可选的,不用任何工具也能走完流程。未经你同意,不会写入、发送或发布任何记录。
 
 ## 🔁 一次会怎么走
 
-1. **判断。** 一次性事件,且只要当下的解决办法,就不进入本流程。
+1. **判断。** 只发生一次而且你只想马上办的事,写代码、翻译、摘要、闲聊,都直接答。问病、问药、心里撑不住、打官司、签长期合同、把大部分积蓄押进去,只整理你说过的话。其余反复出现的个人麻烦,才用这套做法。
 2. **收集事实。** 先用你已经给出的描述和记录。不够时最多问 3 个问题:之前发生过几次?每次发生前一刻发生了什么?试过哪些办法,结果如何?你不想答,就用现有信息继续,并标明哪些是推测。
 3. **分层。** 区分事件、模式、结构。
 4. **选观点。** 借助知识图谱,只选 2-4 个相关观点。
@@ -126,6 +126,10 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 17 个观点不是一张要逐条讲完的清单。图谱用来决定这次先看哪几个:从一个问题进去,沿连线找到相邻观点。Agent 只取其中 2-4 个。
 
 连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则和最简单动作见 [systems-thinking/references/17-viewpoints.md](systems-thinking/references/17-viewpoints.md)。
+
+<p align="center">
+  <img src="systems-thinking/assets/4-knowledge-graph.gif" alt="知识图谱动画：从一个问题进去，沿连线找相邻观点" width="480"/>
+</p>
 
 ```mermaid
 graph LR
@@ -211,14 +215,15 @@ systems-thinking/
 │   ├── 17-viewpoints.md          # 17 个观点:原文规则 + 最简单动作
 │   ├── knowledge-graph.md        # 知识图谱、26 条关联及来源、问题入口表
 │   └── gotchas.md                # 常见偏差与处理
-├── assets/                       # 文章配图,不在本页展示
+├── assets/                       # 知识图谱动画见上文;其余文章配图不在本页展示
 └── evals/
-    └── cases.md                  # 评估用例,尚未运行
+    ├── cases.md                  # 评估用例;A/B 尚未运行
+    └── simulation/               # 同代理模拟记录,不是外部基准
 ```
 
 ## 🧪 评估状态
 
-`evals/cases.md` 按 scc-SKILLS 的用例写法准备了 7 个用例,包含反例和可判定的评分标准,材料来自作者阅读笔记和原文案例。结构检查已在本地运行。A/B 实测和 AI 静态审查尚未运行,因此这里不宣称实际效果。
+`evals/cases.md` 写了可判定的用例,包含反例。结构检查此前已在本地运行。A/B 实测和 AI 静态审查尚未运行。`evals/simulation/` 保存的是同一次编写里、按当时 skill 正文写出的模拟对话和自评分,不是独立模型,这里不把它写成效果数据。
 
 ## 📚 来源与许可
 
