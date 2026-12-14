@@ -2,7 +2,7 @@
 
 对照 skill **0.3.0**。回复是规则改写完成之后,由编写代理按 0.3.0 重新写的,不是独立模型,也不是把第一到第三轮的回复拿来重读。
 
-前 20 个场景的用户话见 [01-user-simulator.md](01-user-simulator.md)。N01-N16 在写规则时没有使用,见 [04-held-out-users.md](04-held-out-users.md)。评分规则仍是 [02-evaluator.md](02-evaluator.md)。
+前 20 个场景的用户话见 [01-user-simulator.md](01-user-simulator.md)。N01-N16 在写规则时没有使用,见 [03-held-out-users.md](03-held-out-users.md)。评分规则仍是 [02-evaluator.md](02-evaluator.md)。
 
 ## 原先的 20 个场景
 
