@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img">
+  <rect width="760" height="420" fill="#F4EFE4"/>
+  <line x1="70" y1="330" x2="710" y2="330" stroke="#2C2C2C" stroke-width="2"/>
+  <line x1="180" y1="330" x2="180" y2="318" stroke="#2C2C2C" stroke-width="1.5"/>
+  <line x1="430" y1="330" x2="430" y2="318" stroke="#2C2C2C" stroke-width="1.5"/>
+  <path d="M90 250 L180 250 L180 90 L690 90" fill="none" stroke="#2C2C2C" stroke-width="2.5"/>
+  <path d="M90 280 L430 280 C 480 280, 500 150, 560 140 L690 136" fill="none" stroke="#2C2C2C" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <line x1="180" y1="180" x2="430" y2="180" stroke="#C45C4A" stroke-width="2"/>
+  <polygon points="180,180 194,174 194,186" fill="#C45C4A"/>
+  <polygon points="430,180 416,174 416,186" fill="#C45C4A"/>
+  <text x="300" y="72" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" fill="#2C2C2C">Tap turned</text>
+  <text x="305" y="164" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" fill="#C45C4A">Delay</text>
+  <text x="620" y="118" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" fill="#2C2C2C">Water warms</text>
+  <text x="680" y="360" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" fill="#2C2C2C">Time</text>
+</svg>

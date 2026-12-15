@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img">
+  <rect width="760" height="460" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+  <g fill="none" stroke="#2C2C2C" stroke-width="2">
+    <circle cx="150" cy="150" r="16"/>
+    <circle cx="124" cy="196" r="16"/>
+    <circle cx="176" cy="196" r="16"/>
+    <circle cx="98" cy="242" r="16"/>
+    <circle cx="150" cy="242" r="16"/>
+    <circle cx="202" cy="242" r="16"/>
+    <circle cx="72" cy="288" r="16"/>
+    <circle cx="124" cy="288" r="16"/>
+    <circle cx="176" cy="288" r="16"/>
+    <circle cx="228" cy="288" r="16"/>
+  </g>
+    <text x="150" y="340" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#2C2C2C">A heap</text>
+  <g fill="#2C2C2C" stroke="#2C2C2C" stroke-width="2">
+    <line x1="470" y1="150" x2="560" y2="118"/>
+    <line x1="560" y1="118" x2="640" y2="168"/>
+    <line x1="640" y1="168" x2="600" y2="260"/>
+    <line x1="600" y1="260" x2="500" y2="250"/>
+    <line x1="500" y1="250" x2="470" y2="150"/>
+    <line x1="470" y1="150" x2="600" y2="260"/>
+    <line x1="560" y1="118" x2="500" y2="250"/>
+    <line x1="640" y1="168" x2="500" y2="250"/>
+  </g>
+  <g fill="#F4EFE4" stroke="#2C2C2C" stroke-width="2">
+    <circle cx="470" cy="150" r="8"/>
+    <circle cx="560" cy="118" r="8"/>
+    <circle cx="640" cy="168" r="8"/>
+    <circle cx="600" cy="260" r="8"/>
+    <circle cx="500" cy="250" r="8"/>
+  </g>
+  <line x1="560" y1="118" x2="560" y2="62" stroke="#C45C4A" stroke-width="2"/>
+  <polygon points="560,48 554,64 566,64" fill="#C45C4A"/>
+    <text x="600" y="58" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#C45C4A">Purpose</text>
+    <text x="555" y="340" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#2C2C2C">A system</text>
+
+</svg>

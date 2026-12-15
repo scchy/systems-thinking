@@ -4,7 +4,7 @@
   <h3>生活里反复出现的麻烦,变成今天就能做的一个动作</h3>
 
   [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-  [![Skill](https://img.shields.io/badge/skill-0.3.1-blue.svg)](systems-thinking/SKILL.md)
+  [![Skill](https://img.shields.io/badge/skill-0.3.2-blue.svg)](systems-thinking/SKILL.md)
 
   **中文** · [⚡ 30 秒上手](#-30-秒上手) · [⚖️ 用和不用](#-用和不用) · [✨ 你会得到什么](#-你会得到什么) · [🕸 知识图谱](#-17-个观点的知识图谱)
 </div>
@@ -54,7 +54,7 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 |---|---|
 | 听完「再坚持一下」,还是不知道今天做什么 | 回复落在一件写清今天做什么的小事 |
 | 又发生了,处理的仍是眼前这一次 | 分开事件、模式和结构,并比较每次发生前一刻 |
-| 建议停在「多努力一点」 | 同一层失败两次,就改到习惯、规则或目标 |
+| 建议停在「多努力一点」 | 同一层失败两次,就换到下一层:数量、习惯、规则、目标 |
 | 一次给出十几个观点 | 只挑 2-4 个相关的,其余留到之后 |
 | 建议听得懂,但对不上你的原话 | 每条建议写明你说过的话,和对应的规则 |
 | 直接替你定「再减一次」或「这个目标放弃」 | 列出选项和理由,决定由你做 |
@@ -118,14 +118,14 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 2. **收集事实。** 先用你已经给出的描述和记录。不够时最多问 3 个问题:之前发生过几次?每次发生前一刻发生了什么?试过哪些办法,结果如何?你不想答,就用现有信息继续,并标明哪些是推测。
 3. **分层。** 区分事件、模式、结构。
 4. **选观点。** 借助知识图谱,只选 2-4 个相关观点。
-5. **给建议。** 每条写清事实依据和对应规则,并考虑周围保持不变的部分。同一层失败两次,就往习惯、规则、目标这些更强的层级走。
+5. **给建议。** 每条写清事实依据和对应规则,并考虑周围保持不变的部分。同一层失败两次,就换到下一层。从弱到强是数量、习惯、规则、目标。
 6. **收敛。** 结尾只给一个今天或本周能做的最小行动。
 
 ## 🕸 17 个观点的知识图谱
 
 17 个观点不是一张要逐条讲完的清单。图谱用来决定这次先看哪几个:从一个问题进去,沿连线找到相邻观点。Agent 只取其中 2-4 个。
 
-连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则和最简单动作见 [systems-thinking/references/17-viewpoints.md](systems-thinking/references/17-viewpoints.md)。
+连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则和最简单动作见 [systems-thinking/references/17-viewpoints.md](systems-thinking/references/17-viewpoints.md)。各观点的图见 [systems-thinking/references/viewpoint-index.md](systems-thinking/references/viewpoint-index.md)。
 
 <p align="center">
   <img src="systems-thinking/assets/4-knowledge-graph.gif" alt="知识图谱动画：从一个问题进去，沿连线找相邻观点" width="480"/>
@@ -213,6 +213,7 @@ systems-thinking/
 ├── SKILL.md                      # 触发描述与行动流程
 ├── references/
 │   ├── 17-viewpoints.md          # 17 个观点:原文规则 + 最简单动作
+│   ├── viewpoint-index.md        # 17 个观点的规则与图对照
 │   ├── knowledge-graph.md        # 知识图谱、26 条关联及来源、问题入口表
 │   └── gotchas.md                # 常见偏差与处理
 ├── assets/                       # 知识图谱动画见上文;其余文章配图不在本页展示

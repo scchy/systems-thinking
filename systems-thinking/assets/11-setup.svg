@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img">
+  <rect width="760" height="360" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+  <circle cx="80" cy="110" r="8" fill="#2C2C2C"/>
+  <line x1="96" y1="110" x2="150" y2="110" stroke="#2C2C2C" stroke-width="2"/>
+  <polygon points="150,110 138,104 138,116" fill="#2C2C2C"/>
+  <rect x="160" y="86" width="48" height="48" fill="url(#hatch)" stroke="#2C2C2C" stroke-width="2"/>
+    <text x="280" y="118" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#2C2C2C">One step: done</text>
+  <circle cx="80" cy="240" r="8" fill="#2C2C2C"/>
+  <g stroke="#2C2C2C" stroke-width="2" fill="#2C2C2C">
+    <line x1="96" y1="240" x2="140" y2="240"/>
+    <polygon points="148,240 136,234 136,246"/>
+    <line x1="156" y1="240" x2="200" y2="240"/>
+    <polygon points="208,240 196,234 196,246"/>
+    <line x1="216" y1="240" x2="260" y2="240"/>
+    <polygon points="268,240 256,234 256,246"/>
+    <line x1="276" y1="240" x2="320" y2="240"/>
+    <polygon points="328,240 316,234 316,246"/>
+    <line x1="336" y1="240" x2="380" y2="240"/>
+    <polygon points="388,240 376,234 376,246"/>
+    <line x1="396" y1="240" x2="440" y2="240"/>
+    <polygon points="448,240 436,234 436,246"/>
+  </g>
+  <rect x="460" y="216" width="48" height="48" fill="none" stroke="#2C2C2C" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="530" y="248" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#2C2C2C">Six steps: skipped</text>
+
+</svg>
