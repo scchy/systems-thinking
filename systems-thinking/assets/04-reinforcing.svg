@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img">
+  <rect width="720" height="440" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+  <g fill="none" stroke="#C45C4A" stroke-width="2.5">
+    <path d="M250 120 C 390 120, 470 180, 470 230"/>
+    <path d="M470 250 C 470 330, 360 360, 280 320"/>
+    <path d="M250 300 C 160 270, 150 180, 220 140"/>
+  </g>
+  <polygon points="470,222 462,238 480,236" fill="#C45C4A"/>
+  <polygon points="268,322 286,328 278,310" fill="#C45C4A"/>
+  <polygon points="214,148 208,166 226,156" fill="#C45C4A"/>
+    <text x="300" y="100" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="22" font-style="italic" font-weight="normal" fill="#2C2C2C">Savings</text>
+    <text x="520" y="250" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="22" font-style="italic" font-weight="normal" fill="#2C2C2C">Interest</text>
+    <text x="200" y="340" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="22" font-style="italic" font-weight="normal" fill="#2C2C2C">Larger sum</text>
+    <text x="360" y="230" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="16" font-style="italic" font-weight="normal" fill="#6E675F">repeats</text>
+
+</svg>

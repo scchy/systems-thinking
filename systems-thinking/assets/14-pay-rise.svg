@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img">
+  <rect width="760" height="440" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+  <line x1="90" y1="40" x2="90" y2="360" stroke="#2C2C2C" stroke-width="2"/>
+  <line x1="90" y1="360" x2="700" y2="360" stroke="#2C2C2C" stroke-width="2"/>
+  <path d="M120 280 L250 280 L250 100 L660 100" fill="none" stroke="#2C2C2C" stroke-width="2.5"/>
+  <path d="M120 280 C 280 280, 340 280, 400 240 S 520 120, 640 108" fill="none" stroke="#C45C4A" stroke-width="2.5"/>
+    <text x="70" y="108" text-anchor="end" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="16" font-style="normal" font-weight="normal" fill="#2C2C2C">$3,600</text>
+    <text x="70" y="284" text-anchor="end" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="16" font-style="normal" font-weight="normal" fill="#2C2C2C">$3,000</text>
+    <text x="430" y="86" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#2C2C2C">Income</text>
+    <text x="500" y="200" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="italic" font-weight="normal" fill="#C45C4A">Spending</text>
+    <text x="250" y="390" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">Pay rise</text>
+    <text x="560" y="390" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">A year later</text>
+
+</svg>

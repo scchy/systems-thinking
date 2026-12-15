@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img">
+  <rect width="720" height="420" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+  <line x1="80" y1="60" x2="80" y2="340" stroke="#2C2C2C" stroke-width="2"/>
+  <line x1="80" y1="340" x2="660" y2="340" stroke="#2C2C2C" stroke-width="2"/>
+  <line x1="80" y1="190" x2="620" y2="190" stroke="#C45C4A" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <path d="M100 190 C 150 190, 160 90, 210 90 S 270 290, 320 290 S 380 90, 430 90 S 490 290, 540 290 S 590 190, 620 190" fill="none" stroke="#2C2C2C" stroke-width="2.5"/>
+    <text x="150" y="70" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">Heating off</text>
+    <text x="300" y="330" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">Heating on</text>
+    <text x="40" y="196" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="normal" font-weight="normal" fill="#C45C4A">20°</text>
+    <text x="640" y="368" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">Time</text>
+
+</svg>

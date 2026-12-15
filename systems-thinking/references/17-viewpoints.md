@@ -2,7 +2,7 @@
 
 来源:英文文章《How to Use Systems Thinking to Win at Life》(17 节),以及作者的阅读笔记。
 英文 "Rule" 均逐字引自原文;"最简单动作"是把规则改写成可以直接执行的一步。
-观点之间的关联见 [knowledge-graph.md](knowledge-graph.md)。
+观点之间的关联见 [knowledge-graph.md](knowledge-graph.md)。各观点的图见 [viewpoint-index.md](viewpoint-index.md)。
 
 ## 01 Look Below the Event(看到事件下面)
 

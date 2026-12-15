@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img">
+  <rect width="760" height="420" fill="#F4EFE4"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#C45C4A" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+
+    <text x="40" y="70" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="normal" font-weight="normal" fill="#2C2C2C">Brief</text>
+  <rect x="220" y="48" width="36" height="28" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+    <text x="280" y="70" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">a day</text>
+    <text x="40" y="150" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="normal" font-weight="normal" fill="#2C2C2C">Design</text>
+  <rect x="220" y="128" width="36" height="28" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+    <text x="280" y="150" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">a day</text>
+    <text x="40" y="230" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="normal" font-weight="normal" fill="#C45C4A">Approval</text>
+  <rect x="220" y="204" width="280" height="32" fill="url(#hatch)" stroke="#C45C4A" stroke-width="2"/>
+    <text x="520" y="228" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#C45C4A">a week</text>
+    <text x="40" y="310" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="20" font-style="normal" font-weight="normal" fill="#2C2C2C">Final files</text>
+  <rect x="220" y="288" width="36" height="28" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+    <text x="280" y="310" text-anchor="start" font-family="Georgia, 'Iowan Old Style', Palatino, 'Palatino Linotype', serif" font-size="18" font-style="italic" font-weight="normal" fill="#2C2C2C">a day</text>
+
+</svg>
