@@ -54,7 +54,7 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 |---|---|
 | 听完「再坚持一下」,还是不知道今天做什么 | 回复落在一件写清今天做什么的小事 |
 | 又发生了,处理的仍是眼前这一次 | 分开事件、模式和结构,并比较每次发生前一刻 |
-| 建议停在「多努力一点」 | 同一层失败两次,就改到习惯、规则或目标 |
+| 建议停在「多努力一点」 | 同一层失败两次,就换到下一层:数量、习惯、规则、目标 |
 | 一次给出十几个观点 | 只挑 2-4 个相关的,其余留到之后 |
 | 建议听得懂,但对不上你的原话 | 每条建议写明你说过的话,和对应的规则 |
 | 直接替你定「再减一次」或「这个目标放弃」 | 列出选项和理由,决定由你做 |
@@ -125,7 +125,7 @@ ln -s "$(pwd)/systems-thinking/systems-thinking" ~/.agents/skills/systems-thinki
 
 17 个观点不是一张要逐条讲完的清单。图谱用来决定这次先看哪几个:从一个问题进去,沿连线找到相邻观点。Agent 只取其中 2-4 个。
 
-连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则、最简单动作和图见 [systems-thinking/references/viewpoint-index.md](systems-thinking/references/viewpoint-index.md)。
+连线依据作者笔记中写出的联系和原文内容整理。笔记里写明的联系,例如只做定点调整可能无效、要看周围保持不变的部分,都收在关联表里。26 条边及来源见 [systems-thinking/references/knowledge-graph.md](systems-thinking/references/knowledge-graph.md)。每个观点的原文规则和最简单动作见 [systems-thinking/references/17-viewpoints.md](systems-thinking/references/17-viewpoints.md)。各观点的图见 [systems-thinking/references/viewpoint-index.md](systems-thinking/references/viewpoint-index.md)。
 
 <p align="center">
   <img src="systems-thinking/assets/4-knowledge-graph.gif" alt="知识图谱动画：从一个问题进去，沿连线找相邻观点" width="480"/>

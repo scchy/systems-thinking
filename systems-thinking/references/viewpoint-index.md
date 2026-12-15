@@ -8,25 +8,23 @@
 
 | 编号 | 观点 | 图里是什么 |
 |---|---|---|
-| 01 | [看到事件下面](#v01) | 冰山:水面上是事件,水面下是模式和结构 |
-| 02 | [什么是系统](#v02) | 一堆沙子,对照互相连着、朝同一个目的的系统 |
-| 03 | [存量与流量](#v03) | 浴缸:流入、存量、流出 |
-| 04 | [增强回路](#v04) | 储蓄生出利息,利息再让本金变大 |
-| 05 | [平衡回路](#v05) | 恒温器把温度拉回 20 度附近 |
-| 06 | [延迟](#v06) | 拧开水龙头之后,水才慢慢变热 |
-| 07 | [增长的极限](#v07) | 增长曲线靠近一条上限后停住 |
-| 08 | [瓶颈](#v08) | 厨房各步骤的产能,烤架只有 15,其余是 40 |
-| 09 | [杠杆点](#v09) | 杠杆:小的一推,换来大的结果 |
-| 10 | [系统优于目标](#v10) | 同一个目标,日常变了和没变,走出不同的线 |
-| 11 | [环境决定行为](#v11) | 一步就做成,对照要跨六步才会去做 |
-| 12 | [会失败的修复](#v12) | 缺口一个月比一个月大 |
-| 13 | [余量](#v13) | 排满时意外溢出来,留空时意外放得下 |
-| 14 | [涨薪却没有变化](#v14) | 收入先跳上去,支出随后追上 |
-| 15 | [忙了一天却没完成](#v15) | 四步里,审批要一周,其余各要一天 |
-| 16 | [在一页纸上画出系统](#v16) | 储蓄在中间,工资和副业流入,房租、外出吃饭、卡债流出,并有一条回路 |
-| 17 | [四个着力点](#v17) | 从弱到强的四级台阶:数量、习惯、规则、目标 |
-
-<a id="v01"></a>
+| 01 | [看到事件下面](#01-look-below-the-event看到事件下面) | 冰山:水面上是事件,水面下是模式和结构 |
+| 02 | [什么是系统](#02-what-a-system-is什么是系统) | 一堆沙子,对照互相连着、朝同一个目的的系统 |
+| 03 | [存量与流量](#03-stocks-and-flows存量与流量) | 浴缸:流入、存量、流出 |
+| 04 | [增强回路](#04-reinforcing-loops增强回路) | 储蓄生出利息,利息再让本金变大 |
+| 05 | [平衡回路](#05-balancing-loops平衡回路) | 恒温器把温度拉回 20 度附近 |
+| 06 | [延迟](#06-delays延迟) | 拧开水龙头之后,水才慢慢变热 |
+| 07 | [增长的极限](#07-limits-to-growth增长的极限) | 增长曲线靠近一条上限后停住 |
+| 08 | [瓶颈](#08-bottlenecks瓶颈) | 厨房各步骤的产能,烤架只有 15,其余是 40 |
+| 09 | [杠杆点](#09-leverage-points杠杆点) | 杠杆:小的一推,换来大的结果 |
+| 10 | [系统优于目标](#10-systems-over-goals系统优于目标) | 同一个目标,日常变了和没变,走出不同的线 |
+| 11 | [环境决定行为](#11-the-setup-produces-the-behaviour环境决定行为) | 一步就做成,对照要跨六步才会去做 |
+| 12 | [会失败的修复](#12-fixes-that-fail会失败的修复) | 缺口一个月比一个月大 |
+| 13 | [余量](#13-slack余量) | 排满时意外溢出来,留空时意外放得下 |
+| 14 | [涨薪却没有变化](#14-worked-case-the-pay-rise-that-changes-nothing案例涨薪却没有变化) | 收入先跳上去,支出随后追上 |
+| 15 | [忙了一天却没完成](#15-worked-case-busy-all-day-and-nothing-finished案例忙了一天却什么都没完成) | 四步里,审批要一周,其余各要一天 |
+| 16 | [在一页纸上画出系统](#16-how-to-draw-a-system-on-one-page在一页纸上画出系统) | 储蓄在中间,工资和副业流入,房租、外出吃饭、卡债流出,并有一条回路 |
+| 17 | [四个着力点](#17-four-places-to-push-from-weakest-to-strongest四个着力点从弱到强) | 从弱到强的四级台阶:数量、习惯、规则、目标 |
 
 ## 01 Look Below the Event(看到事件下面)
 
@@ -34,15 +32,11 @@
 
 <img src="../assets/1-iceberg.gif" alt="冰山:水面上是事件,水面下是模式和结构" width="640"/>
 
-<a id="v02"></a>
-
 ## 02 What a System Is(什么是系统)
 
 > Before you change one thing in your life, look at everything around it that will stay the same. If all of that stays the same, the old problem will probably come back.
 
 <img src="../assets/02-system.svg" alt="一堆互不相干的沙子,对照彼此相连并朝向同一个目的的系统" width="640"/>
-
-<a id="v03"></a>
 
 ## 03 Stocks and Flows(存量与流量)
 
@@ -50,15 +44,11 @@
 
 <img src="../assets/2-bathtub.gif" alt="浴缸:流入、存量和流出" width="640"/>
 
-<a id="v04"></a>
-
 ## 04 Reinforcing Loops(增强回路)
 
 > Look for something in your life that keeps feeding itself and getting worse, like a growing debt. Stop it early, while it is still small.
 
 <img src="../assets/04-reinforcing.svg" alt="储蓄、利息和更大的本金组成一个越转越大的回路" width="640"/>
-
-<a id="v05"></a>
 
 ## 05 Balancing Loops(平衡回路)
 
@@ -66,15 +56,11 @@
 
 <img src="../assets/05-balancing.svg" alt="温度在 20 度上下摆动:偏冷时加热,偏热时停止" width="640"/>
 
-<a id="v06"></a>
-
 ## 06 Delays(延迟)
 
 > After you make a change, give it time to work. At first, judge yourself only on whether you kept doing it, not on the result.
 
 <img src="../assets/06-delay.svg" alt="拧开水龙头之后,要过一段延迟,水才变热" width="640"/>
-
-<a id="v07"></a>
 
 ## 07 Limits to Growth(增长的极限)
 
@@ -82,15 +68,11 @@
 
 <img src="../assets/07-limits.svg" alt="增长曲线靠近上限之后停住" width="640"/>
 
-<a id="v08"></a>
-
 ## 08 Bottlenecks(瓶颈)
 
 > Write down every step between you and what you want. Find the step where things get stuck, and fix only that one. After that, a different step will be the slowest, so check again.
 
 <img src="../assets/08-bottleneck.svg" alt="四根产能柱,烤架只有 15,其余三步是 40" width="640"/>
-
-<a id="v09"></a>
 
 ## 09 Leverage Points(杠杆点)
 
@@ -98,15 +80,11 @@
 
 <img src="../assets/09-leverage.svg" alt="杠杆:一边轻轻一推,另一边得到大的结果" width="640"/>
 
-<a id="v10"></a>
-
 ## 10 Systems Over Goals(系统优于目标)
 
 > For every goal, decide what you will do each day and at what time. Then focus on doing that, not on the goal.
 
 <img src="../assets/3-systems.gif" alt="同一个目标:日常变了会上升,日常不变就停在原地" width="640"/>
-
-<a id="v11"></a>
 
 ## 11 The Setup Produces the Behaviour(环境决定行为)
 
@@ -114,15 +92,11 @@
 
 <img src="../assets/11-setup.svg" alt="一步就做成,对照要连跳六步才去做" width="640"/>
 
-<a id="v12"></a>
-
 ## 12 Fixes That Fail(会失败的修复)
 
 > Before you use a quick fix, ask whether it will make the problem worse later. If you need the same fix more and more often, the fix has become the problem.
 
 <img src="../assets/12-fixes-fail.svg" alt="缺口随月份越变越大" width="640"/>
-
-<a id="v13"></a>
 
 ## 13 Slack(余量)
 
@@ -130,15 +104,11 @@
 
 <img src="../assets/13-slack.svg" alt="排满时意外放不下,留出空档时意外放得下" width="640"/>
 
-<a id="v14"></a>
-
 ## 14 Worked Case: The Pay Rise That Changes Nothing(案例:涨薪却没有变化)
 
 涨薪之后,支出会慢慢涨到和收入一样高;想把多出来的钱留下,得在发薪日先转走。
 
 <img src="../assets/14-pay-rise.svg" alt="收入先跳上一个台阶,支出随后追上" width="640"/>
-
-<a id="v15"></a>
 
 ## 15 Worked Case: Busy All Day and Nothing Finished(案例:忙了一天却什么都没完成)
 
@@ -146,15 +116,11 @@
 
 <img src="../assets/15-busy.svg" alt="四步里审批要一周,接需求、设计和最终文件各要一天" width="640"/>
 
-<a id="v16"></a>
-
 ## 16 How to Draw a System on One Page(在一页纸上画出系统)
 
 一页的中间写想改变的存量,左边写增加它的,右边写减少它的,沿箭头找出回到起点的回路,从向外箭头最多的地方开始。
 
 <img src="../assets/16-one-page.svg" alt="储蓄在中间:工资和副业流入,房租、外出吃饭和卡债流出,并有一条回路" width="640"/>
-
-<a id="v17"></a>
 
 ## 17 Four Places to Push, From Weakest to Strongest(四个着力点,从弱到强)
 
